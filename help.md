@@ -12,4 +12,4 @@
 fact00(353467095876501504)  
 
 ## 개인 정보 보호 정책
-https://github.com/ffwe/sora-bot/blob/main/Privacy-Policy.md  
+https://github.com/discord-chatbot/sora-bot/blob/main/help.md  
